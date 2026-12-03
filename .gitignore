@@ -1,0 +1,55 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python package/build files
+build/
+dist/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Machine learning generated files
+models/
+checkpoints/
+outputs/
+runs/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Temporary files
+*.tmp
+*.bak
+
+# Kaggle dataset
+data/train.csv
+data/test.csv
+data/*
